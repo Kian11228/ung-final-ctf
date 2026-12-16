@@ -8,9 +8,8 @@
     "start": "next start",
     "lint": "next lint",
     "format": "prettier --write .",
-    "test": "vitest",
-    "scaffold:challenge": "tsx scripts/scaffold-challenge.ts",
-    "hash:assets": "tsx scripts/hash-assets.ts"
+    "test": "vitest run",
+    "grade": "tsx scripts/grade.ts"
   },
   "dependencies": {
     "@radix-ui/react-dialog": "^1.1.1",

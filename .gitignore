@@ -12,3 +12,7 @@ yarn-error.log*
 next-env.d.ts
 .vercel
 .env*.local
+
+# Instructor-only material (answer keys, generator) must never be committed
+instructor/
+*.answer-key.json

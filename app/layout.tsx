@@ -1,11 +1,11 @@
 import type { Metadata } from 'next';
-import { Inter } from 'next/font/google';
+
 import './globals.css';
 import { siteConfig } from '@/site.config';
 import Link from 'next/link';
 import { ToastContainer } from '@/components/toast';
 
-const inter = Inter({ subsets: ['latin'], display: 'swap' });
+const inter = { className: '' };
 
 export const metadata: Metadata = {
   title: { default: siteConfig.name, template: `%s | ${siteConfig.name}` },

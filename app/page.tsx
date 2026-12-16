@@ -111,9 +111,9 @@ export default function Home() {
         <h2 className="mb-8 text-center text-3xl font-bold">Why Choose This Platform</h2>
         <div className="grid gap-6 md:grid-cols-3">
           {[
-            { icon: Target, title: 'Real-World Scenarios', desc: 'Challenges based on actual security incidents' },
-            { icon: Shield, title: 'Sequential Unlocking', desc: 'Progress through increasing difficulty levels' },
-            { icon: BookOpen, title: 'Instant Feedback', desc: 'Verify your solutions immediately' }
+            { icon: Target, title: 'Real-World Scenarios', desc: 'Scenarios modeled on common attack and incident types' },
+            { icon: Shield, title: 'Individual Flags', desc: 'Each student is assigned one of 100 flag variants per challenge' },
+            { icon: BookOpen, title: 'Instant Feedback', desc: 'Check your flag immediately in the browser' }
           ].map((feature, i) => (
             <div key={i} className="group rounded-2xl border border-border bg-card p-8 transition-all hover:border-primary/50 hover:shadow-lg hover:-translate-y-1">
               <div className="mb-4 inline-flex h-12 w-12 items-center justify-center rounded-lg bg-primary/10 transition-all group-hover:bg-primary/20 group-hover:scale-110">
@@ -167,7 +167,7 @@ export default function Home() {
       <section className="mt-20 mb-20 rounded-3xl border border-border bg-gradient-to-br from-card to-card/50 p-12 text-center">
         <h2 className="mb-4 text-3xl font-bold">Ready to Begin?</h2>
         <p className="mb-8 text-lg text-muted-foreground">
-          Test your skills across 8 real-world security challenges
+          Test your skills across 8 hands-on security challenges
         </p>
         <Link 
           href="/challenges"
