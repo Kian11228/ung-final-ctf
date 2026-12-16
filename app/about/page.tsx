@@ -6,7 +6,7 @@ export default function AboutPage() {
     {
       icon: Shield,
       title: 'Real-World Security',
-      description: 'Challenges based on actual security incidents and industry scenarios'
+      description: 'Scenarios modeled on common attack techniques and incident types'
     },
     {
       icon: Target,
@@ -54,7 +54,7 @@ export default function AboutPage() {
       <section className="mb-16 rounded-2xl border border-border bg-card p-8">
         <h2 className="mb-4 text-3xl font-bold">Our Mission</h2>
         <p className="text-lg text-muted-foreground">
-          This platform provides hands-on experience with real-world security challenges, 
+          This platform provides hands-on experience with realistic security challenges, 
           preparing students for professional cybersecurity careers. Each challenge is carefully 
           crafted to reinforce course concepts and introduce industry-standard tools and methodologies.
         </p>
@@ -96,10 +96,10 @@ export default function AboutPage() {
           All flags in this CTF follow a standard format for consistency:
         </p>
         <code className="block rounded-lg bg-background p-4 font-mono">
-          ung&#123;descriptive_text_here&#125;
+          ung&#123;descriptive_text_and_unique_suffix&#125;
         </code>
         <p className="mt-4 text-sm text-muted-foreground">
-          Example: <code className="rounded bg-background px-2 py-1">ung&#123;sql_injection_bypass_complete&#125;</code>
+          Example: <code className="rounded bg-background px-2 py-1">ung&#123;example_flag_0123456789abcdef&#125;</code>
         </p>
       </section>
 
@@ -111,7 +111,8 @@ export default function AboutPage() {
             <h3 className="mb-2 font-semibold">Academic Integrity</h3>
             <p className="text-sm text-muted-foreground">
               Work individually unless instructed otherwise. Collaboration on understanding 
-              concepts is encouraged, but flag sharing is prohibited.
+              concepts is encouraged, but flag sharing is prohibited. Every student receives
+              their own flag variant, so a flag copied from a classmate will almost always be rejected.
             </p>
           </div>
           <div>
